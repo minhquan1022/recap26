@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d12">
+<title>Recap 2026 — by Minh Quan</title>
+<style>
+:root{--bg:#090d12;--panel:#111923;--panel2:#0d141d;--line:#263342;--text:#f3f7fb;--muted:#91a0af;--green:#00e6a0;--blue:#6db7ff;--red:#ff647c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#17312f 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input,textarea,select{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:12px 16px;font-weight:750;background:var(--green);color:#04120d}button.secondary{background:#1b2937;color:var(--text);border:1px solid var(--line)}button.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}button.danger{background:#3a1c27;color:#ffc1cb;border:1px solid #63303e}
+.wrap{max-width:1050px;margin:auto;padding:24px 18px 56px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:42px}.brand{font-weight:900;letter-spacing:.04em}.brand span{color:var(--green)}.by{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:6px 10px;border-radius:99px}
+.hero{text-align:center;margin:0 auto 34px;max-width:720px}.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.02;letter-spacing:-.055em;margin:12px 0}.hero p{color:var(--muted);font-size:17px;margin:12px 0 20px}.chips{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.chip{font-size:12px;padding:7px 11px;border:1px solid var(--line);border-radius:99px;color:#c7d4df;background:#101923}
+.layout{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}.panel{background:linear-gradient(180deg,#121c27,#0e151e);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 16px 45px #0003}.panel h2{font-size:17px;margin:0 0 14px;letter-spacing:-.02em}.sub{color:var(--muted);font-size:13px;margin:-7px 0 15px}.field{display:block;margin:13px 0}.field label{display:block;color:#bdc9d4;font-size:13px;font-weight:700;margin-bottom:7px}input,textarea,select{width:100%;border:1px solid var(--line);border-radius:11px;background:#09111a;color:var(--text);padding:12px;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--green)}textarea{min-height:104px;resize:vertical}.row{display:flex;gap:9px}.row>*{flex:1;min-width:0}.dest-list{display:grid;gap:8px;margin:12px 0}.dest{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 12px;background:#0a121b;border:1px solid var(--line);border-radius:12px}.num{width:25px;height:25px;display:grid;place-items:center;border-radius:8px;background:#12372e;color:var(--green);font-weight:800;font-size:12px;flex:none}.dest-name{flex:1;min-width:0;overflow-wrap:anywhere}.dest small{color:var(--muted)}.dest input.dest-name{flex:1 1 90px;padding:7px 8px}.move{background:#1b2937;color:var(--text);padding:4px 10px}.move:disabled{opacity:.3}.remove{background:transparent;color:#ff8c9c;padding:4px 8px;border:0}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions button{flex:1}.preview{position:sticky;top:16px}.canvasbox{overflow:hidden;border-radius:15px;background:#081018;border:1px solid #263849;aspect-ratio:9/16;position:relative}.canvasbox canvas{display:block;width:100%;height:100%}.canvas-label{position:absolute;left:14px;right:14px;top:14px;display:flex;justify-content:space-between;pointer-events:none}.tag{font-size:10px;letter-spacing:.13em;color:#c5d2dc;background:#07111bcc;padding:6px 9px;border:1px solid #ffffff20;border-radius:99px}.preview-note{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-top:10px}.settings{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.toggle{display:flex;align-items:center;gap:9px;color:#cbd6df;font-size:13px;margin:9px 0}.toggle input{width:auto;accent-color:var(--green)}.suggestions{display:flex;gap:7px;flex-wrap:wrap}.suggestion{padding:7px 10px;font-size:12px;background:#102a25;color:#9df5d6;border:1px solid #205b49;border-radius:99px}.distance-total{font-size:13px;color:var(--green);background:#0b211c;border:1px solid #1c493c;border-radius:10px;padding:10px 12px;margin:12px 0}.distance-input{width:86px;padding:7px 8px;font-size:12px}.visits{display:flex;align-items:center;gap:8px;width:100%;padding-left:35px;font-size:12px;color:var(--muted)}.visits input,.visits select{padding:7px 8px;font-size:12px;width:auto}.visits input{width:76px}.notice{color:var(--muted);font-size:12px;line-height:1.6;border-top:1px solid var(--line);padding-top:12px;margin-top:16px}.wide{grid-column:1/-1}.footer{text-align:center;color:#687887;font-size:12px;margin-top:28px}.footer b{color:var(--green)}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.preview{position:static}.wrap{padding:17px 13px 40px}.top{margin-bottom:32px}.panel{padding:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand">MQ<span> / RECAP</span></div><div class="by">by Minh Quan</div></header>
+<section class="hero">
+<div class="eyebrow">YOUR 2026 IN PLACES</div>
+<h1>Đi đâu rồi?</h1>
+<p>Ghi lại những nơi bạn đã đi. Biến hành trình của bạn thành một video bản đồ dọc để chia sẻ.</p>
+<div class="chips"><span class="chip">✦ Recap 2026</span><span class="chip">Tự tính số ngày</span><span class="chip">Video dọc 9:16</span></div>
+</section>
+<main class="layout">
+<section class="panel">
+<h2>01 / Hành trình của bạn</h2><p class="sub">Bắt đầu bằng nơi bạn đang sống, sau đó thêm các điểm đã ghé qua.</p>
+<div class="field"><label for="home">Bạn ở đâu?</label><input id="home" placeholder="Ví dụ: Đông Hưng, Thái Bình"></div>
+<div class="field"><label for="bulk">Bạn đã đi những đâu?</label><textarea id="bulk" placeholder="Mỗi dòng một địa điểm&#10;Ví dụ: Hà Nội&#10;Hạ Long&#10;Yên Tử"></textarea></div>
+<div class="actions"><button id="bulkAdd" class="secondary">＋ Thêm danh sách</button><button id="clear" class="ghost">Xóa tất cả</button></div>
+<div class="field"><label>Gợi ý địa điểm — chạm để thêm</label><div class="suggestions" id="suggestions">
+<button type="button" class="suggestion">Hà Nội</button><button type="button" class="suggestion">Hạ Long</button><button type="button" class="suggestion">Yên Tử</button><button type="button" class="suggestion">Ninh Bình</button><button type="button" class="suggestion">Sa Pa</button><button type="button" class="suggestion">Đà Nẵng</button><button type="button" class="suggestion">Huế</button><button type="button" class="suggestion">Đà Lạt</button><button type="button" class="suggestion">TP. Hồ Chí Minh</button><button type="button" class="suggestion">Mộc Châu</button>
+</div></div>
+<div class="field"><label>Danh sách điểm đến <small id="count" style="color:var(--muted);font-weight:500">(0 địa điểm)</small></label><div class="dest-list" id="destinations"><div class="sub">Chưa có địa điểm nào. Hãy thêm điểm đến phía trên.</div></div></div>
+<div class="distance-total" id="distanceTotal">Tổng khoảng cách đã nhập: 0 km</div>
+<div class="field"><label for="single">Thêm nhanh một địa điểm</label><div class="row"><input id="single" placeholder="Tên địa điểm"><button id="add">Thêm</button></div></div>
+<h2 style="margin-top:24px">02 / Chỉnh sửa video</h2>
+<div class="field"><label for="line1">Chữ mở đầu</label><input id="line1" value="2026, mình đã đi qua"></div>
+<div class="field"><label for="line2">Dòng phụ</label><input id="line2" value="Bao nhiêu nơi, bấy nhiêu kỷ niệm"></div>
+<div class="field"><label for="ending">Danh hiệu cuối video</label><input id="ending" value="THE EXPLORER"></div>
+<div class="settings">
+<label class="toggle"><input id="showCount" type="checkbox" checked> Hiện số địa điểm</label>
+<label class="toggle"><input id="showYear" type="checkbox" checked> Hiện năm 2026</label>
+<label class="toggle"><input id="showEnd" type="checkbox" checked> Hiện danh hiệu</label>
+<label class="toggle"><input id="showBy" type="checkbox" checked> Hiện by Minh Quan</label>
+<label class="toggle"><input id="showDistance" type="checkbox" checked> Hiện tổng km</label>
+<label class="toggle"><input id="showVisits" type="checkbox" checked> Hiện số lần đi</label>
+</div>
+<div class="field"><label for="speed">Nhịp chuyển cảnh</label><select id="speed"><option value="1">Chậm — cinematic</option><option value="1.5" selected>Vừa — cân bằng</option><option value="2.2">Nhanh — sôi động</option></select></div>
+<div class="actions"><button id="make">▶ Tạo video</button></div>
+<div class="actions" style="margin-top:8px"><button id="image" class="secondary">Lưu ảnh</button><button id="backup" class="ghost">Sao lưu dữ liệu</button><button id="restore" class="ghost">Khôi phục</button></div>
+<input id="file" type="file" accept=".json,application/json" hidden>
+<div class="notice">Video được dựng ngay trên trình duyệt và cần có mạng. Tên địa điểm được gửi tới OpenStreetMap để tìm vị trí, tọa độ được gửi tới OSRM để tìm đường. Quãng đường = km một chiều × 2 × số lần trong năm 2026 (mỗi ngày tính 365 lần, mỗi tháng 12 lần). Dữ liệu được tự lưu trên trình duyệt này.</div>
+</section>
+<section class="panel preview">
+<h2>03 / Xem trước</h2><p class="sub">Khung video dọc 9:16 · Có thể phát thử trước khi lưu.</p>
+<div class="canvasbox"><canvas id="scene" width="720" height="1280"></canvas></div>
+<div class="preview-note"><span id="status">Sẵn sàng tạo video</span><span id="progress">0%</span></div>
+<div class="actions" style="margin-top:13px"><button id="play" class="secondary">Xem chuyển động</button><button id="download" class="ghost" disabled>Lưu video</button></div>
+<p class="notice">Nếu trình duyệt không hỗ trợ xuất video, bạn vẫn có thể quay màn hình phần xem trước.</p>
+</section>
+</main>
+<footer class="footer">Made with care · <b>by Minh Quan</b></footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+let places=[],distances=[],visits=[],periods=[],anim=null,recorded=null,recorder=null,raf=null;
+const canvas=$('scene'),ctx=canvas.getContext('2d');
+function addPlace(v){v=v.trim();if(v&&!places.some(x=>x.toLowerCase()===v.toLowerCase())){places.push(v);distances.push(0);visits.push(1);periods.push('năm')}renderList();draw(1)}
+function updateDistance(i,value){distances[i]=Math.max(0,Number(value)||0);updateTotal();draw(1)}
+function renderList(){$('count').textContent=`(${places.length} địa điểm)`;$('destinations').innerHTML='';if(!places.length){$('destinations').innerHTML='<div class="sub">Chưa có địa điểm nào. Hãy thêm điểm đến phía trên.</div>';updateTotal();return}places.forEach((p,i)=>{let d=document.createElement('div');d.className='dest';let n=document.createElement('span');n.className='num';n.textContent=String(i+1).padStart(2,'0');let name=document.createElement('input');name.className='dest-name';name.value=p;name.setAttribute('aria-label','Tên địa điểm '+(i+1));name.onchange=()=>{let v=name.value.trim();if(v)places[i]=v;renderList();draw(1)};let km=document.createElement('input');km.className='distance-input';km.type='number';km.min='0';km.step='0.1';km.placeholder='km tự tính';km.value=distances[i]||'';km.title='Số km một chiều từ nhà (để trống để tự tính)';km.setAttribute('aria-label','Khoảng cách đến '+p+' tính bằng km');km.onchange=()=>updateDistance(i,km.value);let del=document.createElement('button');del.className='remove';del.textContent='×';del.title='Xóa địa điểm';del.onclick=()=>{places.splice(i,1);distances.splice(i,1);visits.splice(i,1);periods.splice(i,1);renderList();draw(1)};let row=document.createElement('div');row.className='visits';let times=document.createElement('input');times.type='number';times.min='1';times.step='1';times.inputMode='numeric';times.value=visits[i];times.setAttribute('aria-label','Số lần đi '+p);times.oninput=()=>{visits[i]=Math.max(1,Math.floor(Number(times.value))||1);draw(1)};times.onchange=()=>{times.value=visits[i]};let per=document.createElement('select');per.setAttribute('aria-label','Khoảng thời gian của '+p);['ngày','tháng','năm'].forEach(u=>per.add(new Option('trong 1 '+u,u)));per.value=periods[i];per.onchange=()=>{periods[i]=per.value;draw(1)};row.append('Đã đi',times,'lần',per);[['↑',-1,'Đưa lên'],['↓',1,'Đưa xuống']].forEach(([t,step,title])=>{let b=document.createElement('button');b.type='button';b.className='move';b.textContent=t;b.title=title;b.setAttribute('aria-label',title+' '+p);b.disabled=!places[i+step];b.onclick=()=>{[places,distances,visits,periods].forEach(a=>[a[i],a[i+step]]=[a[i+step],a[i]]);renderList();draw(1)};row.append(b)});d.append(n,name,km,del,row);$('destinations').append(d)});updateTotal()}
+$('bulkAdd').onclick=()=>{$('bulk').value.split(/\n/).forEach(addPlace);$('bulk').value=''};
+document.querySelectorAll('.suggestion').forEach(btn=>btn.addEventListener('click',()=>addPlace(btn.textContent)));
+$('add').onclick=()=>{addPlace($('single').value);$('single').value=''};
+$('single').addEventListener('keydown',e=>{if(e.key==='Enter')$('add').click()});
+$('clear').onclick=()=>{if(places.length&&!window.confirm('Xóa tất cả địa điểm?'))return;places=[];distances=[];visits=[];periods=[];renderList();draw(1)};
+const W=720,H=1280,FONT='system-ui,sans-serif',tiles=new Map(),routes={};
+let geo={};try{geo=JSON.parse(localStorage.getItem('mq-geo'))||{}}catch(e){}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const merc=([lon,lat])=>[(lon+180)/360,.5-Math.log((1+Math.sin(lat*Math.PI/180))/(1-Math.sin(lat*Math.PI/180)))/(4*Math.PI)];
+const clamp=v=>Math.max(0,Math.min(1,v)),ease=v=>{v=clamp(v);return v*v*(3-2*v)},lerp=(a,b,t)=>a+(b-a)*t;
+function tile(z,x,y){const k=z+'/'+y+'/'+x;let t=tiles.get(k);if(t)return t;const img=new Image();img.crossOrigin='anonymous';t={img};t.done=new Promise(res=>{img.onload=()=>{res();if(!raf&&!busy)queueDraw()};img.onerror=()=>{tiles.delete(k);res()}});img.src='https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/'+k;tiles.set(k,t);return t}
+let pending=false,busy=false;function queueDraw(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;if(!raf&&!busy)draw()})}
+const ready=t=>t.img.complete&&t.img.naturalWidth;
+function visible(c){const z=Math.max(2,Math.min(17,Math.floor(c.z))),n=2**z,size=256*2**(c.z-z),ox=W/2-c.x*n*size,oy=H/2-c.y*n*size,a=[];for(let x=Math.floor(-ox/size);x<=Math.floor((W-ox)/size);x++)for(let y=Math.max(0,Math.floor(-oy/size));y<=Math.min(n-1,Math.floor((H-oy)/size));y++)a.push({z,x,y,wx:((x%n)+n)%n,px:ox+x*size,py:oy+y*size,size});return a}
+function drawMap(c){ctx.fillStyle='#1d3a4a';ctx.fillRect(0,0,W,H);for(const v of visible(c)){const t=tile(v.z,v.wx,v.y);if(ready(t)){ctx.drawImage(t.img,v.px,v.py,v.size+1,v.size+1);continue}for(let u=1;u<=5&&v.z-u>=0;u++){const m=2**u,p=tiles.get((v.z-u)+'/'+Math.floor(v.y/m)+'/'+Math.floor(v.wx/m));if(p&&ready(p)){ctx.drawImage(p.img,(v.wx%m)*256/m,(v.y%m)*256/m,256/m,256/m,v.px,v.py,v.size+1,v.size+1);break}}}ctx.fillStyle='#0004';ctx.fillRect(0,0,W,H)}
+const screen=(c,p)=>{const s=256*2**c.z;return[W/2+(p[0]-c.x)*s,H/2+(p[1]-c.y)*s]};
+function fit(pts){const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),a=Math.min(...xs),b=Math.max(...xs),c=Math.min(...ys),d=Math.max(...ys);return{x:(a+b)/2,y:(c+d)/2,z:Math.min(16,Math.log2(Math.min(500/((b-a)||1e-9),560/((d-c)||1e-9))/256))}}
+const mix=(a,b,t)=>{t=ease(t);return{x:lerp(a.x,b.x,t),y:lerp(a.y,b.y,t),z:lerp(a.z,b.z,t)}};
+async function locate(name){const k=name.trim().toLowerCase();if(geo[k])return geo[k];await sleep(1100);const res=await fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=vn&accept-language=vi&q='+encodeURIComponent(name));if(!res.ok)throw new Error('Máy chủ tìm địa điểm đang lỗi');const j=await res.json();if(!j.length)throw new Error('Không tìm thấy "'+name+'". Hãy ghi thêm xã, tỉnh');geo[k]=[+j[0].lon,+j[0].lat];try{localStorage.setItem('mq-geo',JSON.stringify(geo))}catch(e){}return geo[k]}
+const rkey=(a,b)=>a.join()+';'+b.join();
+async function route(a,b){const k=rkey(a,b);if(routes[k])return routes[k];try{const j=await(await fetch('https://router.project-osrm.org/route/v1/driving/'+k+'?overview=full&geometry=geojson')).json();routes[k]={line:j.routes[0].geometry.coordinates,km:j.routes[0].distance/1000,road:true}}catch(e){const dx=(b[0]-a[0])*104,dy=(b[1]-a[1])*111;return{line:[a,b],km:Math.hypot(dx,dy),road:false}}return routes[k]}
+const key=s=>s.trim().toLowerCase();
+function legs(){const h=geo[key($('home').value)];if(!h)return[];return places.map((p,i)=>{const g=geo[key(p)],r=g&&routes[rkey(h,g)];return r&&{name:p,i,pts:r.line.map(merc),km:distances[i]||r.km}}).filter(Boolean)}
+const yearly=i=>visits[i]*({'ngày':365,'tháng':12,'năm':1}[periods[i]]);
+const kmOf=i=>{const l=legs().find(l=>l.i===i);return distances[i]||(l?l.km:0)};
+const totalKm=()=>places.reduce((s,_,i)=>s+kmOf(i)*2*yearly(i),0),totalTimes=()=>places.reduce((s,_,i)=>s+yearly(i),0);
+const fmt=n=>Math.round(n).toLocaleString('vi-VN');
+function updateTotal(){$('distanceTotal').textContent='Tổng quãng đường cả năm (đi và về): '+fmt(totalKm())+' km'}
+function text(s,x,y,size,color='#fff',max=660){ctx.save();ctx.textAlign='center';ctx.font='800 '+size+'px '+FONT;ctx.lineJoin='round';ctx.lineWidth=size/8;ctx.strokeStyle='#000a';ctx.strokeText(s,x,y,max);ctx.fillStyle=color;ctx.fillText(s,x,y,max);ctx.restore()}
+function label(p,title,sub){ctx.save();ctx.font='bold 25px '+FONT;if(title.length>28)title=title.slice(0,27)+'…';const w=Math.max(ctx.measureText(title).width,sub?ctx.measureText(sub).width:0)+66,h=sub?68:46,x=Math.max(10,Math.min(W-w-10,p[0]-w/2)),y=p[1]+(sub?-h-14:18);ctx.fillStyle='#111a22e6';ctx.beginPath();ctx.rect(x,y,w,h);ctx.fill();ctx.fillStyle='#da251d';ctx.fillRect(x+12,y+13,30,20);ctx.fillStyle='#ffe600';ctx.font='18px '+FONT;ctx.fillText('★',x+19,y+30);ctx.fillStyle='#fff';ctx.font='bold 25px '+FONT;ctx.fillText(title,x+52,y+32);if(sub){ctx.fillStyle='#ffd84d';ctx.font='bold 19px '+FONT;ctx.fillText(sub,x+52,y+57)}ctx.restore();ctx.beginPath();ctx.arc(p[0],p[1],7,0,7);ctx.fillStyle='#fff';ctx.fill()}
+function smooth(c,pts,shift){const q=[];pts.forEach((p,i)=>{const v=screen(c,p),l=q[q.length-1];if(!l||i===pts.length-1||Math.hypot(v[0]-l[0],v[1]-l[1])>9)q.push(v)});
+ const o=q.map((p,i)=>{const a=q[Math.max(0,i-1)],b=q[Math.min(q.length-1,i+1)],dx=b[0]-a[0],dy=b[1]-a[1],n=Math.hypot(dx,dy)||1,w=shift*Math.sin(Math.PI*i/(q.length-1||1));return[p[0]-dy/n*w,p[1]+dx/n*w]});
+ const out=[o[0]];let from=o[0];for(let i=1;i<o.length;i++){const ctl=o[i],to=i===o.length-1?o[i]:[(o[i][0]+o[i+1][0])/2,(o[i][1]+o[i+1][1])/2];for(let k=1;k<=6;k++){const t=k/6,u=1-t;out.push([u*u*from[0]+2*u*t*ctl[0]+t*t*to[0],u*u*from[1]+2*u*t*ctl[1]+t*t*to[1]])}from=to}return out}
+function path(c,pts,f,shift,width,alpha){const q=smooth(c,pts,shift),d=q.slice(1).map((p,i)=>Math.hypot(p[0]-q[i][0],p[1]-q[i][1]));let left=d.reduce((a,b)=>a+b,0)*clamp(f),end=q[0];ctx.beginPath();ctx.moveTo(...q[0]);for(let i=0;i<d.length&&left>0;i++){const k=Math.min(1,left/(d[i]||1));end=[lerp(q[i][0],q[i+1][0],k),lerp(q[i][1],q[i+1][1],k)];ctx.lineTo(...end);left-=d[i]}ctx.lineCap=ctx.lineJoin='round';ctx.strokeStyle='rgba(255,255,255,'+alpha+')';ctx.lineWidth=width;ctx.shadowColor='#8fffe0';ctx.shadowBlur=8;ctx.stroke();ctx.shadowBlur=0;return end}
+const passes=i=>Math.max(2,Math.min(16,yearly(i)));
+function trips(c,l,f){const xs=l.pts.map(p=>screen(c,p)),span=Math.hypot(Math.max(...xs.map(p=>p[0]))-Math.min(...xs.map(p=>p[0])),Math.max(...xs.map(p=>p[1]))-Math.min(...xs.map(p=>p[1]))),sc=Math.max(.35,Math.min(1.2,span/450)),N=passes(l.i),u=N*Math.pow(clamp(f),1.5);let bike=null;for(let n=0;n<N&&n<u;n++){const part=Math.min(1,u-n),back=n%2,pts=back?[...l.pts].reverse():l.pts,shift=(((n*7)%11)-5)*2.4*sc*(back?-1:1),end=path(c,pts,part,n?shift:0,(n?3:6)*sc,n?.6:1);if(part<1)bike=end}if(bike){ctx.font=Math.round(24+12*sc)+'px '+FONT;ctx.fillText('🛵',bike[0]-18,bike[1]+10)}}
+const kmText=n=>n<10?n.toLocaleString('vi-VN',{maximumFractionDigits:1}):fmt(n);
+function scaleBar(c){const lat=Math.atan(Math.sinh(Math.PI*(1-2*c.y))),mpp=40075016*Math.cos(lat)/(256*2**c.z),target=mpp*140,base=10**Math.floor(Math.log10(target)),m=[5,2,1].map(x=>x*base).find(x=>x<=target),w=m/mpp,x=W-20-w,y=H-34;ctx.fillStyle='#fff';ctx.fillRect(x,y,w,4);ctx.fillRect(x,y-6,3,10);ctx.fillRect(x+w-3,y-6,3,10);ctx.font='bold 16px '+FONT;ctx.fillText(m>=1000?m/1000+' km':m+' m',x,y-10)}
+const homeSub=()=>$('home').value.split(',').pop().trim();
+function overlay(c,L,k,f){const h=L[0]&&L[0].pts[0];for(let j=0;j<=k&&j<L.length;j++)trips(c,L[j],j<k?1:f);
+ for(let j=0;j<=k&&j<L.length;j++){const l=L[j];label(screen(c,l.pts[l.pts.length-1]),l.name,$('showVisits').checked?visits[l.i]+' lần/'+periods[l.i]:'')}if(h)label(screen(c,h),'Nhà',homeSub())}
+function brand(y){const s=[$('showYear').checked?'2026':'',$('showBy').checked?'by Minh Quan':''].filter(Boolean).join(' · ');if(s)text(s,W/2,y,22)}
+function summary(k){const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#081018ee');g.addColorStop(.3,'#08101800');g.addColorStop(.7,'#08101800');g.addColorStop(1,'#081018ee');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);const km=totalKm()*k;if($('showDistance').checked){text(fmt(km)+' km',W/2,140,88);text('Bằng '+(km/1650).toLocaleString('vi-VN',{maximumFractionDigits:1})+' lần chiều dài Việt Nam',W/2,190,28)}if($('showCount').checked){text(fmt(totalTimes()*k),W/2,1060,110,'#ffc93c');text('lần đi',W/2,1105,34)}if($('showEnd').checked)text($('ending').value,W/2,1175,32,'#ffd84d');brand(1235)}
+const credit=()=>{ctx.font='14px '+FONT;ctx.fillStyle='#fffb';ctx.fillText('Ảnh: Esri, Maxar · Đường đi: © OpenStreetMap',12,H-10)};
+let earth=null,off=document.createElement('canvas');off.width=off.height=400;
+function loadEarth(){const c=document.createElement('canvas');c.width=c.height=1024;const x=c.getContext('2d'),list=[];for(let i=0;i<4;i++)for(let j=0;j<4;j++){const t=tile(2,i,j);list.push(t.done.then(()=>{if(ready(t))x.drawImage(t.img,i*256,j*256)}))}return Promise.all(list).then(()=>{earth=x.getImageData(0,0,1024,1024).data})}
+function globe(t){ctx.fillStyle='#000';ctx.fillRect(0,0,W,H);if(!earth)return;const o=off.getContext('2d'),im=o.createImageData(400,400),lon0=lerp(40,106,ease(t))*Math.PI/180,lat0=16*Math.PI/180,s0=Math.sin(lat0),c0=Math.cos(lat0);for(let py=0;py<400;py++)for(let px=0;px<400;px++){const x=px/199.5-1,y=1-py/199.5,r=x*x+y*y;if(r>1)continue;const z=Math.sqrt(1-r),lat=Math.asin(z*s0+y*c0),lon=lon0+Math.atan2(x,z*c0-y*s0),m=merc([((lon*180/Math.PI+540)%360)-180,Math.max(-85,Math.min(85,lat*180/Math.PI))]),k=(Math.min(1023,m[1]*1024|0)*1024+Math.min(1023,m[0]*1024|0))*4,n=(py*400+px)*4,sh=.45+.55*z;im.data[n]=earth[k]*sh;im.data[n+1]=earth[k+1]*sh;im.data[n+2]=earth[k+2]*sh;im.data[n+3]=255}o.putImageData(im,0,0);const s=620*(1+ease((t-.6)/.4)*.8);ctx.drawImage(off,(W-s)/2,680-s/2,s,s);text($('line1').value,W/2,170,56);text($('line2').value,W/2,230,34)}
+function timeline(L){const h=L[0].pts[0],vn={...Object.fromEntries(['x','y'].map((k,i)=>[k,merc([106.3,16.5])[i]])),z:5.2},cams=L.map(l=>fit([h,...l.pts])),all=fit(L.flatMap(l=>l.pts)),home={x:h[0],y:h[1],z:Math.min(11,cams[0].z)},S=1.5/Number($('speed').value),I=2.5*S,Z=2*S,D=5*S,O=4*S,total=I+Z+D*L.length+O;
+ const render=t=>{if(t<I){globe(t/I);return}if(t<I+Z){const c=mix(vn,home,(t-I)/Z);drawMap(c);label(screen(c,h),'Nhà',homeSub());brand(110);credit();return}let u=t-I-Z,k=Math.floor(u/D);if(k<L.length){const q=(u-k*D)/D,c=mix(k?cams[k-1]:home,cams[k],q/.25),f=clamp((q-.2)/.7);drawMap(c);overlay(c,L,k,f);scaleBar(c);if($('showDistance').checked)text('+'+kmText(L[k].km)+' km',W/2,90,44,'#ffd84d');if($('showCount').checked)text(fmt(yearly(L[k].i)*f)+' lần',W/2,1160,60,'#ffc93c');brand(130)}else{u-=D*L.length;const c=mix(cams[L.length-1],all,u/S);drawMap(c);overlay(c,L,L.length,1);summary(ease(u/(2*S)))}credit()};
+ return{render,total,mapStart:I}}
+function draw(){const L=legs();if(L.length){const c=fit(L.flatMap(l=>l.pts));drawMap(c);overlay(c,L,L.length,1);summary(1)}else{const m=merc([106.3,16.5]);drawMap({x:m[0],y:m[1],z:5.2});text($('line1').value,W/2,150,52);text('Bấm "Tạo video" để dựng bản đồ',W/2,1180,30)}credit();updateTotal()}
+async function prepare(){if(!$('home').value.trim())throw new Error('Hãy nhập nơi bạn ở');if(!places.length)throw new Error('Hãy thêm ít nhất một địa điểm');$('status').textContent='Đang tìm địa điểm…';const h=await locate($('home').value);let straight=0;for(const p of places){const g=await locate(p),r=await route(h,g);if(!r.road){straight++;routes[rkey(h,g)]=r}}const tl=timeline(legs());$('status').textContent='Đang tải ảnh vệ tinh…';const need=new Set();for(let t=tl.mapStart;t<tl.total;t+=.15){tl.render(t);}await loadEarth();await Promise.race([Promise.all([...tiles.values()].map(t=>t.done)),sleep(20000)]);updateTotal();return{tl,note:straight?' ('+straight+' chặng vẽ đường thẳng)':''}}
+function stopAnim(){if(raf)cancelAnimationFrame(raf);raf=null}
+async function run(record){if(busy)return;busy=true;stopAnim();$('make').disabled=$('play').disabled=true;const end=()=>{busy=false;raf=null;$('make').disabled=$('play').disabled=false};
+ try{const{tl,note}=await prepare();let stream,chunks=[];if(record){if(!canvas.captureStream||!window.MediaRecorder)throw new Error('Trình duyệt chưa hỗ trợ xuất video');stream=canvas.captureStream(30);const mime=['video/mp4','video/webm;codecs=vp9','video/webm;codecs=vp8','video/webm'].find(x=>MediaRecorder.isTypeSupported(x));$('download').disabled=true;recorder=new MediaRecorder(stream,mime?{mimeType:mime,videoBitsPerSecond:8e6}:{});recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};recorder.onstop=()=>{recorded=new Blob(chunks,{type:recorder.mimeType||'video/webm'});$('download').disabled=false;$('status').textContent='Video đã sẵn sàng'+note;stream.getTracks().forEach(x=>x.stop());end();draw()};tl.render(0);recorder.start()}
+  $('status').textContent=(record?'Đang quay video…':'Đang phát thử…')+note;const start=performance.now();const frame=now=>{const t=(now-start)/1000;tl.render(Math.min(t,tl.total));$('progress').textContent=Math.round(clamp(t/tl.total)*100)+'%';if(t<tl.total)raf=requestAnimationFrame(frame);else{raf=null;if(record)recorder.stop();else end()}};raf=requestAnimationFrame(frame)}
+ catch(e){$('status').textContent=e.message||'Không tạo được video';end()}}
+$('play').onclick=()=>run(false);
+$('make').onclick=()=>run(true);
+['home','line1','line2','ending','showCount','showYear','showEnd','showBy','showDistance','showVisits'].forEach(id=>$(id).addEventListener('input',()=>draw()));
+$('download').onclick=()=>{if(!recorded)return;saveFile(recorded,'by-minh-quan-recap-2026.'+(recorded.type.includes('mp4')?'mp4':'webm'))};
+const KEY='mq-recap-2026',TEXTS=['home','line1','line2','ending','speed'],CHECKS=['showCount','showYear','showEnd','showBy','showDistance','showVisits'];
+function snapshot(){let o={places,distances,visits,periods,texts:{},checks:{}};TEXTS.forEach(id=>o.texts[id]=$(id).value);CHECKS.forEach(id=>o.checks[id]=$(id).checked);return o}
+function apply(o){if(!o||!Array.isArray(o.places))throw new Error('invalid');places=o.places.map(String);distances=places.map((_,i)=>Math.max(0,Number(o.distances?.[i])||0));visits=places.map((_,i)=>Math.max(1,Math.floor(Number(o.visits?.[i]))||1));periods=places.map((_,i)=>['ngày','tháng','năm'].includes(o.periods?.[i])?o.periods[i]:'năm');TEXTS.forEach(id=>{if(typeof o.texts?.[id]==='string')$(id).value=o.texts[id]});CHECKS.forEach(id=>{if(typeof o.checks?.[id]==='boolean')$(id).checked=o.checks[id]})}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(snapshot()))}catch(e){}}
+['input','change','click'].forEach(t=>document.addEventListener(t,()=>setTimeout(save,0)));
+function saveFile(blob,filename){let url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),30000)}
+$('image').onclick=()=>{stopAnim();draw(1);canvas.toBlob(b=>{if(b)saveFile(b,'recap-2026.png')})};
+$('backup').onclick=()=>saveFile(new Blob([JSON.stringify(snapshot(),null,2)],{type:'application/json'}),'recap-2026-backup.json');
+$('restore').onclick=()=>$('file').click();
+$('file').onchange=async()=>{let f=$('file').files[0];if(!f)return;try{apply(JSON.parse(await f.text()));renderList();draw(1);save();$('status').textContent='Đã khôi phục dữ liệu'}catch(e){$('status').textContent='File sao lưu không hợp lệ'}$('file').value=''};
+try{let saved=localStorage.getItem(KEY);if(saved)apply(JSON.parse(saved))}catch(e){}
+renderList();draw(1);
+</script>
+</body></html>
